@@ -5,6 +5,8 @@ In this program I used two different method to solve this problem in Euclidean s
 1. Brute-Force
 2. Divide and Conquer
 
+## Time Complexity
+
 The first one is a naive approach toward solving this problem which we measure every possible distance between all the points. It has O(n^2) Time Complexity.
 
 The Second one is a better solution and it will dived the input points to two sub problems and recursively search for the solution. In this program I used "Merge Sort" and Since I sort points based on their x-coordinates and passed it to function "closestPair()" and another time in this function sort some points based on their y-coordinates, it has O(n*log^2 n) Time complexity.
